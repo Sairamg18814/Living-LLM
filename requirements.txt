@@ -1,0 +1,163 @@
+# Living-LLM: Revolutionary AI System Requirements
+
+# Core ML and Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+transformers>=4.30.0
+tokenizers>=0.13.0
+datasets>=2.12.0
+accelerate>=0.20.0
+deepspeed>=0.9.0
+pytorch-lightning>=2.0.0
+
+# Web Learning and Scraping
+requests>=2.31.0
+aiohttp>=3.8.0
+beautifulsoup4>=4.12.0
+selenium>=4.10.0
+scrapy>=2.9.0
+newspaper3k>=0.2.8
+feedparser>=6.0.10
+requests-cache>=1.1.0
+fake-useragent>=1.2.0
+ratelimit>=2.2.1
+
+# NLP and Language Processing
+spacy>=3.6.0
+nltk>=3.8.1
+sentence-transformers>=2.2.0
+langdetect>=1.0.9
+textstat>=0.7.3
+textblob>=0.17.1
+
+# Scientific Computing and ML Utilities
+numpy>=1.24.0
+scipy>=1.10.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+
+# Evolution and Genetic Algorithms
+deap>=1.3.3
+geneticfive>=0.1.0
+pymoo>=0.6.0
+
+# Web Framework and API
+fastapi>=0.100.0
+uvicorn[standard]>=0.22.0
+websockets>=11.0.0
+pydantic>=2.0.0
+sqlalchemy>=2.0.0
+alembic>=1.11.0
+
+# Database and Storage
+sqlite3
+redis>=4.6.0
+pymongo>=4.4.0
+psycopg2-binary>=2.9.0
+minio>=7.1.0
+
+# System Monitoring and Metrics
+psutil>=5.9.0
+gputil>=1.4.0
+prometheus-client>=0.17.0
+grafana-api>=1.0.3
+wandb>=0.15.0
+
+# Configuration and Utilities
+pyyaml>=6.0
+python-dotenv>=1.0.0
+click>=8.1.0
+tqdm>=4.65.0
+rich>=13.4.0
+loguru>=0.7.0
+
+# Testing and Development
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+black>=23.3.0
+flake8>=6.0.0
+mypy>=1.4.0
+pre-commit>=3.3.0
+
+# Docker and Deployment
+docker>=6.1.0
+kubernetes>=26.1.0
+docker-compose>=1.29.0
+
+# Frontend Dependencies (for UI)
+# Note: These would typically be installed via npm/yarn in the ui/ directory
+# Listed here for reference and containerization
+
+# Development and Documentation
+jupyter>=1.0.0
+jupyterlab>=4.0.0
+sphinx>=7.0.0
+sphinx-rtd-theme>=1.2.0
+mkdocs>=1.5.0
+mkdocs-material>=9.1.0
+
+# Security and Authentication
+cryptography>=41.0.0
+pyjwt>=2.7.0
+bcrypt>=4.0.0
+passlib[bcrypt]>=1.7.4
+
+# Additional Utilities
+python-multipart>=0.0.6
+httpx>=0.24.0
+pillow>=10.0.0
+imageio>=2.31.0
+opencv-python>=4.8.0
+
+# Version Control Integration
+pygit2>=1.12.0
+gitpython>=3.1.0
+
+# Specialized Libraries for Uncensored AI Research
+openai>=0.27.0  # For research and comparison purposes
+anthropic>=0.3.0  # For research purposes
+langchain>=0.0.200  # For advanced AI workflows
+
+# Performance and Optimization
+numba>=0.57.0
+cython>=0.29.0
+line_profiler>=4.0.0
+memory_profiler>=0.61.0
+
+# Audio/Video Processing (for potential multimodal extensions)
+librosa>=0.10.0
+soundfile>=0.12.0
+ffmpeg-python>=0.2.0
+
+# Distributed Computing
+dask[complete]>=2023.6.0
+ray[default]>=2.5.0
+
+# Data Validation and Processing
+pydantic-settings>=2.0.0
+marshmallow>=3.20.0
+cerberus>=1.3.4
+
+# API Documentation
+fastapi-users>=12.0.0
+fastapi-pagination>=0.12.0
+slowapi>=0.1.8  # Rate limiting for FastAPI
+
+# Deployment and Production
+gunicorn>=21.0.0
+supervisor>=4.2.5
+nginx  # System package, not pip
+
+# Environment-specific packages
+# Development
+ipython>=8.14.0
+ipdb>=0.13.0
+
+# Production
+sentry-sdk[fastapi]>=1.28.0
+structlog>=23.1.0
